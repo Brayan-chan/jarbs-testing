@@ -43,7 +43,7 @@ const AboutSection = () => {
             crecimiento empresarial y optimizan procesos.
           </p>
 
-          <div className="relative bg-black text-white rounded-2xl p-8 md:p-12 shadow-2xl shadow-black/30">
+          <div className="relative bg-black text-white rounded-2xl p-8 md:p-12 shadow-2xl shadow-white/30">
             <h3 className="text-3xl md:text-4xl font-bold mb-4">
               "Innovamos con software, diseñamos con propósito, transformamos
               industrias."

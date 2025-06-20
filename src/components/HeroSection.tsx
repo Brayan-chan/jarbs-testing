@@ -50,7 +50,7 @@ const HeroSection = () => {
 
         {/* Main Message */}
         <div className="relative max-w-4xl mx-auto mb-8">
-          <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 shadow-2xl shadow-black/50">
+          <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 shadow-2xl shadow-white/30">
             <h2
               ref={subtitleRef}
               className="text-3xl md:text-4xl text-white font-bold mb-4"
@@ -90,7 +90,7 @@ const HeroSection = () => {
       {/* Modal */}
       {showModal && (
         <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl p-8 max-w-md w-full relative shadow-2xl shadow-black/70">
+          <div className="bg-white rounded-2xl p-8 max-w-md w-full relative shadow-2xl shadow-white/50">
             <button
               onClick={() => setShowModal(false)}
               className="absolute top-4 right-4 text-black hover:text-gray-600"

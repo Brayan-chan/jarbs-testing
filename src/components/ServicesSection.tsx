@@ -85,7 +85,7 @@ const ServicesSection = () => {
               className="group relative"
             >
               {/* Card */}
-              <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:border-white/20 shadow-xl shadow-black/20 hover:shadow-2xl hover:shadow-black/40">
+              <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:border-white/20 shadow-xl shadow-white/20 hover:shadow-2xl hover:shadow-white/40">
                 {/* Icon */}
                 <div className="text-center mb-6">
                   <div className="relative inline-block">

@@ -68,7 +68,7 @@ const TechnologiesSection = () => {
               className="group relative"
             >
               {/* Card */}
-              <div className="relative flex flex-col items-center p-6 bg-black/5 backdrop-blur-sm border border-black/10 rounded-xl hover:bg-black/10 transition-all duration-300 hover:scale-110 hover:border-black/20 shadow-lg shadow-black/10 hover:shadow-xl hover:shadow-black/20">
+              <div className="relative flex flex-col items-center p-6 bg-black/5 backdrop-blur-sm border border-black/10 rounded-xl hover:bg-black/10 transition-all duration-300 hover:scale-110 hover:border-black/20 shadow-lg shadow-white/20 hover:shadow-xl hover:shadow-white/30">
                 <div className="text-4xl mb-3 transform group-hover:scale-125 transition-transform duration-300">
                   {tech.logo}
                 </div>

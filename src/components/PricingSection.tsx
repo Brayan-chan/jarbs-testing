@@ -96,7 +96,7 @@ const PricingSection = () => {
               ref={(el) => {
                 if (el) cardsRef.current[index] = el;
               }}
-              className="bg-black text-white border-none hover:scale-105 transition-transform duration-300 p-6 group shadow-xl shadow-black/30 hover:shadow-2xl hover:shadow-black/50"
+              className="bg-black text-white border-none hover:scale-105 transition-transform duration-300 p-6 group shadow-xl shadow-white/30 hover:shadow-2xl hover:shadow-white/50"
             >
               <CardHeader className="text-center">
                 <div className="flex justify-center mb-4 text-white group-hover:scale-110 transition-transform duration-300">
