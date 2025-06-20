@@ -1,0 +1,23 @@
+import HeroSection from "./HeroSection";
+import ServicesSection from "./ServicesSection";
+import TechnologiesSection from "./TechnologiesSection";
+import PortfolioSection from "./PortfolioSection";
+import PricingSection from "./PricingSection";
+import Footer from "./Footer";
+import AnimatedCurve from "./AnimatedCurve";
+
+function Home() {
+  return (
+    <div className="w-full min-h-screen bg-white relative">
+      <AnimatedCurve />
+      <HeroSection />
+      <ServicesSection />
+      <TechnologiesSection />
+      <PortfolioSection />
+      <PricingSection />
+      <Footer />
+    </div>
+  );
+}
+
+export default Home;
