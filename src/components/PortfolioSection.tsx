@@ -43,22 +43,21 @@ const PortfolioSection = () => {
 
         <div
           ref={contentRef}
-          className="max-w-4xl mx-auto text-center p-16 bg-gray-900 rounded-2xl relative"
+          className="max-w-4xl mx-auto text-center p-16 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl relative shadow-2xl shadow-black/30"
         >
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent rounded-2xl"></div>
           <div className="relative z-10">
             <h3 className="text-3xl md:text-5xl font-bold mb-6 text-white">
-              Tu proyecto puede estar aquí
+              Tu proyecto puede estar aquí.
             </h3>
             <p className="text-xl text-gray-300 mb-8">
-              Sé el primero. Contáctanos.
+              Sé el primero en transformar tu idea en una solución digital.
             </p>
             <Button
               className="bg-white text-black hover:bg-gray-200 px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
               onClick={() => window.open("https://wa.me/1234567890", "_blank")}
             >
               <MessageCircle className="w-5 h-5 mr-2" />
-              Contactar Ahora
+              Contáctanos
             </Button>
           </div>
         </div>

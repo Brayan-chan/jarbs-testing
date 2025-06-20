@@ -30,45 +30,55 @@ const Footer = () => {
   }, []);
 
   const socialLinks = [
-    { icon: <Instagram className="w-6 h-6" />, href: "#", label: "Instagram" },
-    { icon: <Twitter className="w-6 h-6" />, href: "#", label: "Twitter" },
+    { icon: <Twitter className="w-6 h-6" />, href: "#", label: "X (Twitter)" },
     { icon: <Linkedin className="w-6 h-6" />, href: "#", label: "LinkedIn" },
-    {
-      icon: <Mail className="w-6 h-6" />,
-      href: "mailto:contact@jarbssolutions.com",
-      label: "Email",
-    },
+    { icon: <Instagram className="w-6 h-6" />, href: "#", label: "Instagram" },
   ];
 
   return (
-    <footer ref={footerRef} className="bg-black text-white py-16">
+    <footer
+      ref={footerRef}
+      className="bg-white text-black py-16 border-t border-black/10"
+    >
       <div ref={contentRef} className="container mx-auto px-6">
         <div className="text-center mb-12">
           <h3 className="text-3xl md:text-4xl font-bold mb-4">
             JARB'S SOLUTIONS
           </h3>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
             Transformando ideas en soluciones digitales innovadoras
           </p>
         </div>
 
-        <div className="flex justify-center space-x-8 mb-12">
+        {/* Social Media */}
+        <div className="flex justify-center space-x-8 mb-8">
           {socialLinks.map((link, index) => (
             <a
               key={index}
               href={link.href}
               aria-label={link.label}
-              className="p-3 bg-gray-800 rounded-full hover:bg-white hover:text-black transition-all duration-300 hover:scale-110"
+              className="p-3 bg-black text-white rounded-full hover:bg-gray-800 transition-all duration-300 hover:scale-110 shadow-lg shadow-black/20 hover:shadow-xl hover:shadow-black/30"
             >
               {link.icon}
             </a>
           ))}
         </div>
 
-        <div className="border-t border-gray-800 pt-8 text-center">
-          <p className="text-gray-400">
-            © {new Date().getFullYear()} JARB'S Solutions. Todos los derechos
-            reservados.
+        {/* Contact */}
+        <div className="text-center mb-8">
+          <p className="text-gray-600 mb-2">Contacto general:</p>
+          <a
+            href="mailto:contact@jarbssolutions.com"
+            className="text-black font-semibold hover:underline"
+          >
+            contact@jarbssolutions.com
+          </a>
+        </div>
+
+        {/* Copyright */}
+        <div className="border-t border-black/10 pt-8 text-center">
+          <p className="text-gray-600">
+            © 2025 JARB'S Solutions. Todos los derechos reservados.
           </p>
         </div>
       </div>
