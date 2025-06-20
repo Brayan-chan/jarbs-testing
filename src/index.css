@@ -66,6 +66,10 @@
   }
 }
 
+.opacity-custom {
+  opacity: 0.08;
+}
+
 @layer base {
   * {
     @apply border-border;

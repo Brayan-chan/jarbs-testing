@@ -42,11 +42,11 @@ const AnimatedCurve = () => {
   return (
     <div
       ref={containerRef}
-      className="fixed top-0 left-0 w-full h-full pointer-events-none z-10 opacity-15 md:opacity-20"
+      className="fixed top-0 left-0 w-full h-full pointer-events-none z-10 opacity-custom"
     >
       <svg
-        width="1376"
-        height="1378"
+        width="1500"
+        height="1500"
         viewBox="0 0 1376 1378.07"
         className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
         xmlns="http://www.w3.org/2000/svg"
