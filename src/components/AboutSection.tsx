@@ -36,7 +36,7 @@ const AboutSection = () => {
             ¿Quiénes somos?
           </h2>
 
-          <p className="text-xl md:text-2xl text-gray-600 mb-12 leading-relaxed">
+          <p className="text-xl md:text-2xl text-black mb-12 leading-relaxed">
             JARB'S Solutions es una empresa especializada en el desarrollo de
             software personalizado y aplicaciones innovadoras. Nos enfocamos en
             transformar ideas en soluciones digitales que impulsan el

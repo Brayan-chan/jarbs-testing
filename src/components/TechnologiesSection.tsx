@@ -60,7 +60,7 @@ const TechnologiesSection = () => {
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-black mb-4">
             Tecnologías que dominamos
           </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg md:text-xl text-black max-w-2xl mx-auto">
             Utilizamos las herramientas más modernas y eficientes del mercado
           </p>
         </div>
@@ -79,7 +79,7 @@ const TechnologiesSection = () => {
                 <div className="text-3xl md:text-4xl mb-2 md:mb-3 transform group-hover:scale-110 md:group-hover:scale-125 transition-transform duration-300">
                   {tech.logo}
                 </div>
-                <span className="text-xs md:text-sm font-medium text-gray-700 group-hover:text-black transition-colors duration-300 text-center">
+                <span className="text-xs md:text-sm font-medium text-black group-hover:text-black transition-colors duration-300 text-center">
                   {tech.name}
                 </span>
 

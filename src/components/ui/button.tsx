@@ -9,13 +9,13 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-black text-white shadow hover:bg-gray-800",
-        destructive: "bg-black text-white shadow-sm hover:bg-gray-800",
+        default: "bg-black text-white shadow hover:bg-black",
+        destructive: "bg-black text-white shadow-sm hover:bg-black",
         outline:
           "border border-black bg-white shadow-sm hover:bg-black hover:text-white",
         secondary:
-          "bg-white text-black shadow-sm hover:bg-gray-100 border border-black",
-        ghost: "hover:bg-gray-100 hover:text-black",
+          "bg-white text-black shadow-sm hover:bg-white border border-black",
+        ghost: "hover:bg-white hover:text-black",
         link: "text-black underline-offset-4 hover:underline",
       },
       size: {

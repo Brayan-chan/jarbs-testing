@@ -41,13 +41,13 @@ const CTASection = () => {
             ¿Listo para revolucionar tu negocio?
           </h2>
 
-          <p className="text-xl md:text-2xl text-gray-300 mb-12 leading-relaxed">
+          <p className="text-xl md:text-2xl text-white mb-12 leading-relaxed">
             Transforma tu idea en una solución digital que impulse tu
             crecimiento.
           </p>
 
           <Button
-            className="bg-white text-black hover:bg-gray-200 px-12 py-6 text-xl font-semibold rounded-full transition-all duration-300 hover:scale-105 shadow-2xl shadow-white/40 hover:shadow-white/60"
+            className="bg-white text-black hover:bg-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-300 hover:scale-105 shadow-2xl shadow-white/40 hover:shadow-white/60"
             onClick={() => window.open("https://wa.me/529812438166", "_blank")}
           >
             <MessageCircle className="w-6 h-6 mr-3" />

@@ -49,12 +49,14 @@ const PortfolioSection = () => {
             <h3 className="text-3xl md:text-5xl font-bold mb-6 text-white">
               Tu proyecto puede estar aquí.
             </h3>
-            <p className="text-xl text-gray-300 mb-8">
+            <p className="text-xl text-white mb-8">
               Sé el primero en transformar tu idea en una solución digital.
             </p>
             <Button
-              className="bg-white text-black hover:bg-gray-200 px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
-              onClick={() => window.open("https://wa.me/529812438166", "_blank")}
+              className="bg-white text-black hover:bg-white px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
+              onClick={() =>
+                window.open("https://wa.me/529812438166", "_blank")
+              }
             >
               <MessageCircle className="w-5 h-5 mr-2" />
               Contáctanos

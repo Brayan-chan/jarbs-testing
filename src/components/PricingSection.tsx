@@ -80,10 +80,10 @@ const PricingSection = () => {
           <h2 className="text-4xl md:text-6xl font-bold text-black mb-4">
             Planes de pricing
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-4">
+          <p className="text-xl text-black max-w-2xl mx-auto mb-4">
             Modelos de pago flexibles adaptados a tu negocio
           </p>
-          <p className="text-sm text-gray-500 max-w-3xl mx-auto">
+          <p className="text-sm text-black max-w-3xl mx-auto">
             Nuestros precios se ajustan a la magnitud y uso del proyecto. Cotiza
             sin compromiso.
           </p>
@@ -105,7 +105,7 @@ const PricingSection = () => {
                 <CardTitle className="text-2xl font-bold text-white">
                   {option.title}
                 </CardTitle>
-                <CardDescription className="text-gray-300 text-lg">
+                <CardDescription className="text-white text-lg">
                   {option.description}
                 </CardDescription>
               </CardHeader>
@@ -114,7 +114,7 @@ const PricingSection = () => {
                   {option.features.map((feature, featureIndex) => (
                     <li
                       key={featureIndex}
-                      className="flex items-center text-gray-200"
+                      className="flex items-center text-white"
                     >
                       <span className="w-2 h-2 bg-white rounded-full mr-3"></span>
                       {feature}

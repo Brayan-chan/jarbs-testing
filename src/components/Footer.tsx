@@ -30,7 +30,11 @@ const Footer = () => {
   }, []);
 
   const socialLinks = [
-    { icon: <Facebook className="w-6 h-6" />, href:"https://www.facebook.com/profile.php?id=61577346688381", label: "Facebook" },
+    {
+      icon: <Facebook className="w-6 h-6" />,
+      href: "https://www.facebook.com/profile.php?id=61577346688381",
+      label: "Facebook",
+    },
     { icon: <Instagram className="w-6 h-6" />, href: "#", label: "Instagram" },
   ];
 
@@ -44,7 +48,7 @@ const Footer = () => {
           <h3 className="text-3xl md:text-4xl font-bold mb-4">
             JARB'S SOLUTIONS
           </h3>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <p className="text-black text-lg max-w-2xl mx-auto">
             Transformando ideas en soluciones digitales innovadoras
           </p>
         </div>
@@ -58,7 +62,7 @@ const Footer = () => {
               aria-label={link.label}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-3 bg-black text-white rounded-full hover:bg-gray-800 transition-all duration-300 hover:scale-110 shadow-lg shadow-white/30 hover:shadow-xl hover:shadow-white/50"
+              className="p-3 bg-black text-white rounded-full hover:bg-black transition-all duration-300 hover:scale-110 shadow-lg shadow-black/30 hover:shadow-xl hover:shadow-black/50"
             >
               {link.icon}
             </a>
@@ -67,7 +71,7 @@ const Footer = () => {
 
         {/* Contact */}
         <div className="text-center mb-8">
-          <p className="text-gray-600 mb-2">Contacto general:</p>
+          <p className="text-black mb-2">Contacto general:</p>
           <a
             href="mailto:jarbs.solutions@gmail.com"
             className="text-black font-semibold hover:underline"
@@ -78,7 +82,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="border-t border-black/10 pt-8 text-center">
-          <p className="text-gray-600">
+          <p className="text-black">
             © 2025 JARB'S Solutions. Todos los derechos reservados.
           </p>
         </div>
