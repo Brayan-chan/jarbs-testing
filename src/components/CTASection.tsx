@@ -48,7 +48,7 @@ const CTASection = () => {
 
           <Button
             className="bg-white text-black hover:bg-gray-200 px-12 py-6 text-xl font-semibold rounded-full transition-all duration-300 hover:scale-105 shadow-2xl shadow-white/40 hover:shadow-white/60"
-            onClick={() => window.open("https://wa.me/1234567890", "_blank")}
+            onClick={() => window.open("https://wa.me/529812438166", "_blank")}
           >
             <MessageCircle className="w-6 h-6 mr-3" />
             Comenzar ahora

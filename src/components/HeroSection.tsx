@@ -76,7 +76,7 @@ const HeroSection = () => {
               <Button
                 className="bg-black text-white border-2 border-white hover:bg-white hover:text-black px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
                 onClick={() =>
-                  window.open("https://wa.me/1234567890", "_blank")
+                  window.open("https://wa.me/529812438166", "_blank")
                 }
               >
                 <MessageCircle className="w-5 h-5 mr-2" />
@@ -107,7 +107,7 @@ const HeroSection = () => {
               <Button
                 className="w-full bg-black text-white hover:bg-gray-800"
                 onClick={() =>
-                  window.open("https://wa.me/1234567890", "_blank")
+                  window.open("https://wa.me/529812438166", "_blank")
                 }
               >
                 <MessageCircle className="w-5 h-5 mr-2" />
@@ -116,7 +116,7 @@ const HeroSection = () => {
               <Button
                 className="w-full bg-white text-black border-2 border-black hover:bg-gray-100"
                 onClick={() =>
-                  window.open("mailto:contact@jarbssolutions.com", "_blank")
+                  window.open("mailto:jarbs.solutions@gmail.com", "_blank")
                 }
               >
                 Email

@@ -54,7 +54,7 @@ const PortfolioSection = () => {
             </p>
             <Button
               className="bg-white text-black hover:bg-gray-200 px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
-              onClick={() => window.open("https://wa.me/1234567890", "_blank")}
+              onClick={() => window.open("https://wa.me/529812438166", "_blank")}
             >
               <MessageCircle className="w-5 h-5 mr-2" />
               Contáctanos

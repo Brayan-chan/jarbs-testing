@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Instagram, Twitter, Linkedin, Mail } from "lucide-react";
+import { Instagram, Twitter, Linkedin, Mail, Facebook } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -30,8 +30,7 @@ const Footer = () => {
   }, []);
 
   const socialLinks = [
-    { icon: <Twitter className="w-6 h-6" />, href: "#", label: "X (Twitter)" },
-    { icon: <Linkedin className="w-6 h-6" />, href: "#", label: "LinkedIn" },
+    { icon: <Facebook className="w-6 h-6" />, href:"https://www.facebook.com/profile.php?id=61577346688381", label: "Facebook" },
     { icon: <Instagram className="w-6 h-6" />, href: "#", label: "Instagram" },
   ];
 
@@ -57,6 +56,8 @@ const Footer = () => {
               key={index}
               href={link.href}
               aria-label={link.label}
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-black text-white rounded-full hover:bg-gray-800 transition-all duration-300 hover:scale-110 shadow-lg shadow-white/30 hover:shadow-xl hover:shadow-white/50"
             >
               {link.icon}
@@ -68,10 +69,10 @@ const Footer = () => {
         <div className="text-center mb-8">
           <p className="text-gray-600 mb-2">Contacto general:</p>
           <a
-            href="mailto:contact@jarbssolutions.com"
+            href="mailto:jarbs.solutions@gmail.com"
             className="text-black font-semibold hover:underline"
           >
-            contact@jarbssolutions.com
+            jarbs.solutions@gmail.com
           </a>
         </div>
 
