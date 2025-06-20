@@ -70,7 +70,7 @@ const IAAutomationSection = () => {
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-black mb-4">
             Automatizamos procesos. Activamos el futuro.
           </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-black max-w-3xl mx-auto leading-relaxed">
             Creamos soluciones con inteligencia artificial, agentes autónomos, y
             automatizaciones que trabajan por ti 24/7.
           </p>
@@ -85,7 +85,7 @@ const IAAutomationSection = () => {
               }}
               className="group relative"
             >
-              <div className="relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-2xl p-6 hover:bg-white transition-all duration-300 hover:scale-105 hover:border-gray-300 shadow-lg shadow-gray-100 hover:shadow-xl hover:shadow-gray-200">
+              <div className="relative bg-white backdrop-blur-sm border border-black rounded-2xl p-6 hover:bg-white transition-all duration-300 hover:scale-105 hover:border-black shadow-lg shadow-black/20 hover:shadow-xl hover:shadow-black/30">
                 <div className="text-center mb-6">
                   <div className="relative inline-block">
                     <div className="bg-black text-white p-3 rounded-full transform group-hover:scale-110 transition-transform duration-300">
@@ -95,10 +95,10 @@ const IAAutomationSection = () => {
                 </div>
 
                 <div className="text-center">
-                  <h3 className="text-lg md:text-xl font-bold text-black mb-3 group-hover:text-gray-800 transition-colors">
+                  <h3 className="text-lg md:text-xl font-bold text-black mb-3 group-hover:text-black transition-colors">
                     {solution.title}
                   </h3>
-                  <p className="text-gray-600 text-sm md:text-base leading-relaxed group-hover:text-gray-700 transition-colors">
+                  <p className="text-black text-sm md:text-base leading-relaxed group-hover:text-black transition-colors">
                     {solution.description}
                   </p>
                 </div>

@@ -70,7 +70,7 @@ const ServicesSection = () => {
           <h2 className="text-4xl md:text-6xl font-bold mb-4 text-white">
             Tipos de soluciones que desarrollamos
           </h2>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <p className="text-xl text-white max-w-2xl mx-auto">
             Desarrollamos soluciones digitales que transforman tu negocio
           </p>
         </div>
@@ -97,10 +97,10 @@ const ServicesSection = () => {
 
                 {/* Content */}
                 <div className="text-center">
-                  <h3 className="text-xl font-bold text-white mb-3 group-hover:text-gray-200 transition-colors">
+                  <h3 className="text-xl font-bold text-white mb-3 group-hover:text-white transition-colors">
                     {service.title}
                   </h3>
-                  <p className="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors">
+                  <p className="text-white text-sm leading-relaxed group-hover:text-white transition-colors">
                     {service.description}
                   </p>
                 </div>

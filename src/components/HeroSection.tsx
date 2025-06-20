@@ -57,7 +57,7 @@ const HeroSection = () => {
             >
               Soluciones inteligentes, resultados reales.
             </h2>
-            <p className="text-xl md:text-2xl text-gray-300 font-light leading-relaxed mb-8">
+            <p className="text-xl md:text-2xl text-white font-light leading-relaxed mb-8">
               Creamos aplicaciones y software a la medida que transforman
               procesos en experiencias inteligentes.
             </p>
@@ -65,7 +65,7 @@ const HeroSection = () => {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Button
-                className="bg-white text-black hover:bg-gray-200 px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
+                className="bg-white text-black hover:bg-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105"
                 onClick={() => setShowModal(true)}
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -93,19 +93,19 @@ const HeroSection = () => {
           <div className="bg-white rounded-2xl p-8 max-w-md w-full relative shadow-2xl shadow-white/50">
             <button
               onClick={() => setShowModal(false)}
-              className="absolute top-4 right-4 text-black hover:text-gray-600"
+              className="absolute top-4 right-4 text-black hover:text-black"
             >
               <X className="w-6 h-6" />
             </button>
             <h3 className="text-2xl font-bold text-black mb-4">
               Agenda tu reunión
             </h3>
-            <p className="text-gray-600 mb-6">
+            <p className="text-black mb-6">
               Contáctanos para discutir tu proyecto y cómo podemos ayudarte.
             </p>
             <div className="space-y-4">
               <Button
-                className="w-full bg-black text-white hover:bg-gray-800"
+                className="w-full bg-black text-white hover:bg-black"
                 onClick={() =>
                   window.open("https://wa.me/529812438166", "_blank")
                 }
@@ -114,7 +114,7 @@ const HeroSection = () => {
                 WhatsApp
               </Button>
               <Button
-                className="w-full bg-white text-black border-2 border-black hover:bg-gray-100"
+                className="w-full bg-white text-black border-2 border-black hover:bg-white"
                 onClick={() =>
                   window.open("mailto:jarbs.solutions@gmail.com", "_blank")
                 }
