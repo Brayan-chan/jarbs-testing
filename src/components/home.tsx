@@ -1,6 +1,7 @@
 import HeroSection from "./HeroSection";
 import AboutSection from "./AboutSection";
 import ServicesSection from "./ServicesSection";
+import IAAutomationSection from "./IAAutomationSection";
 import TechnologiesSection from "./TechnologiesSection";
 import PortfolioSection from "./PortfolioSection";
 import PricingSection from "./PricingSection";
@@ -15,6 +16,7 @@ function Home() {
       <HeroSection />
       <AboutSection />
       <ServicesSection />
+      <IAAutomationSection />
       <TechnologiesSection />
       <PortfolioSection />
       <PricingSection />
