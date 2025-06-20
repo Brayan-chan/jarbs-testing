@@ -45,25 +45,25 @@ const AnimatedCurve = () => {
       className="fixed top-0 left-0 w-full h-full pointer-events-none z-10 opacity-20"
     >
       <svg
-        width="600"
-        height="800"
-        viewBox="0 0 600 800"
+        width="800"
+        height="1000"
+        viewBox="0 0 800 1000"
         className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
         xmlns="http://www.w3.org/2000/svg"
       >
         <path
           ref={curveRef}
-          d="M 50 150 
-             Q 200 250, 300 450 
-             Q 350 550, 300 600 
-             Q 250 650, 200 550 
-             Q 150 450, 350 350 
-             Q 500 300, 550 400
-             Q 580 500, 520 600
-             Q 450 700, 400 650"
+          d="M 100 200 
+             Q 300 350, 400 600 
+             Q 450 750, 400 800 
+             Q 350 850, 300 750 
+             Q 200 600, 500 500 
+             Q 650 450, 700 550
+             Q 750 650, 680 750
+             Q 600 850, 550 800"
           fill="none"
           stroke="black"
-          strokeWidth="25"
+          strokeWidth="30"
           strokeLinecap="round"
           strokeLinejoin="round"
         />

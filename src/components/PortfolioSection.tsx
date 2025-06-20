@@ -43,7 +43,7 @@ const PortfolioSection = () => {
 
         <div
           ref={contentRef}
-          className="max-w-4xl mx-auto text-center p-16 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl relative shadow-2xl shadow-black/30"
+          className="max-w-4xl mx-auto text-center p-16 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl relative shadow-2xl shadow-white/30"
         >
           <div className="relative z-10">
             <h3 className="text-3xl md:text-5xl font-bold mb-6 text-white">

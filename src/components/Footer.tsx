@@ -57,7 +57,7 @@ const Footer = () => {
               key={index}
               href={link.href}
               aria-label={link.label}
-              className="p-3 bg-black text-white rounded-full hover:bg-gray-800 transition-all duration-300 hover:scale-110 shadow-lg shadow-black/20 hover:shadow-xl hover:shadow-black/30"
+              className="p-3 bg-black text-white rounded-full hover:bg-gray-800 transition-all duration-300 hover:scale-110 shadow-lg shadow-white/30 hover:shadow-xl hover:shadow-white/50"
             >
               {link.icon}
             </a>
