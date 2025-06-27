@@ -55,8 +55,8 @@ const AnimatedCurve = () => {
       className="fixed top-0 left-0 w-full h-full pointer-events-none z-10 opacity-custom"
     >
       <svg
-        width="1500"
-        height="1500"
+        width="1800"
+        height="1800"
         viewBox="0 0 1376 1378.07"
         className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
         xmlns="http://www.w3.org/2000/svg"
