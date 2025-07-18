@@ -3,13 +3,14 @@
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.jarbssolutions.com" }],
-      "destination": "https://jarbssolutions.com/:1",
+      "destination": "https://jarbssolutions.com/$1",
       "permanent": true
-    },
+    }
+  ],
+  "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://jarbssolutions.com/:1",
-      "permanent": true
+      "destination": "/index.html"
     }
   ],
   "headers": [
