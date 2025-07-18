@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Instagram, Twitter, Linkedin, Mail, Facebook } from "lucide-react";
+import { LegalLinksFooter } from "./LegalLinks";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -79,6 +80,9 @@ const Footer = () => {
             jarbs.solutions@gmail.com
           </a>
         </div>
+
+        {/* Legal Links */}
+        <LegalLinksFooter />
 
         {/* Copyright */}
         <div className="border-t border-black/10 pt-8 text-center">
