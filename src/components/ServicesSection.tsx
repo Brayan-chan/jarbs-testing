@@ -1,62 +1,57 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Smartphone, Globe, Settings, BarChart3, Workflow } from "lucide-react";
+import {
+  BarChart3,
+  Bot,
+  Gauge,
+  MessageSquare,
+  PanelsTopLeft,
+  Route,
+  Settings,
+  Workflow,
+} from "lucide-react";
+import { useI18n } from "@/i18n";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const ServicesSection = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const cardsRef = useRef<HTMLDivElement[]>([]);
+  const { t } = useI18n();
 
-  const services = [
-    {
-      icon: <Globe className="w-12 h-12" />,
-      title: "Aplicaciones web empresariales",
-      description:
-        "Plataformas web robustas y escalables para empresas de todos los tamaños",
-    },
-    {
-      icon: <Smartphone className="w-12 h-12" />,
-      title: "Apps móviles nativas / híbridas",
-      description:
-        "Aplicaciones móviles para iOS y Android con experiencia nativa",
-    },
-    {
-      icon: <Settings className="w-12 h-12" />,
-      title: "Sistemas de gestión y CRM",
-      description:
-        "Soluciones personalizadas para gestionar clientes y procesos empresariales",
-    },
-    {
-      icon: <BarChart3 className="w-12 h-12" />,
-      title: "Dashboards / BI para toma de decisiones",
-      description:
-        "Herramientas de análisis y visualización de datos para decisiones inteligentes",
-    },
-    {
-      icon: <Workflow className="w-12 h-12" />,
-      title: "Automatización de flujos y procesos",
-      description:
-        "Optimización y automatización de procesos empresariales complejos",
-    },
+  const icons = [
+    <Workflow className="w-7 h-7" />,
+    <Bot className="w-7 h-7" />,
+    <Settings className="w-7 h-7" />,
+    <PanelsTopLeft className="w-7 h-7" />,
+    <BarChart3 className="w-7 h-7" />,
+    <MessageSquare className="w-7 h-7" />,
+    <Gauge className="w-7 h-7" />,
+    <Route className="w-7 h-7" />,
   ];
+
+  const outcomes = t.services.outcomes.map(([title, description], index) => ({
+    icon: icons[index],
+    title,
+    description,
+  }));
 
   useEffect(() => {
     if (sectionRef.current && cardsRef.current.length > 0) {
       gsap.fromTo(
         cardsRef.current,
-        { opacity: 0, y: 50 },
+        { opacity: 0, y: 50, rotateX: -8 },
         {
           opacity: 1,
           y: 0,
+          rotateX: 0,
           duration: 0.8,
-          stagger: 0.2,
-          ease: "power2.out",
+          stagger: 0.08,
+          ease: "power3.out",
           scrollTrigger: {
             trigger: sectionRef.current,
-            start: "top 80%",
-            end: "bottom 20%",
+            start: "top 70%",
           },
         },
       );
@@ -64,55 +59,48 @@ const ServicesSection = () => {
   }, []);
 
   return (
-    <div ref={sectionRef} className="py-20 bg-black relative overflow-hidden">
+    <section
+      id="soluciones"
+      ref={sectionRef}
+      className="relative overflow-hidden bg-[#f5f5f5] py-24 text-black md:py-32"
+    >
       <div className="container mx-auto px-6 relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-bold mb-4 text-white">
-            Tipos de soluciones que desarrollamos
+        <div className="mb-16 max-w-4xl">
+          <p className="mb-5 text-sm uppercase tracking-[0.35em] text-black/45">
+            {t.services.eyebrow}
+          </p>
+          <h2 className="text-4xl font-semibold leading-tight md:text-6xl">
+            {t.services.title}
           </h2>
-          <p className="text-xl text-white max-w-2xl mx-auto">
-            Desarrollamos soluciones digitales que transforman tu negocio
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-black/60">
+            {t.services.copy}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {services.map((service, index) => (
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4">
+          {outcomes.map((service, index) => (
             <div
               key={index}
               ref={(el) => {
                 if (el) cardsRef.current[index] = el;
               }}
-              className="group relative"
+              className="group relative min-h-[240px] rounded-lg border border-black/10 bg-white p-6 shadow-[0_20px_80px_rgba(0,0,0,0.08)] transition-all duration-500 hover:-translate-y-2 hover:bg-black hover:text-white"
             >
-              {/* Card */}
-              <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:border-white/20 shadow-xl shadow-white/20 hover:shadow-2xl hover:shadow-white/40">
-                {/* Icon */}
-                <div className="text-center mb-6">
-                  <div className="relative inline-block">
-                    <div className="bg-white text-black p-4 rounded-full transform group-hover:scale-110 transition-transform duration-300">
-                      {service.icon}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className="text-center">
-                  <h3 className="text-xl font-bold text-white mb-3 group-hover:text-white transition-colors">
-                    {service.title}
-                  </h3>
-                  <p className="text-white text-sm leading-relaxed group-hover:text-white transition-colors">
-                    {service.description}
-                  </p>
-                </div>
-
-                {/* Hover Effect Line */}
-                <div className="absolute bottom-0 left-0 h-1 bg-white w-0 group-hover:w-full transition-all duration-500 rounded-b-2xl" />
+              <div className="mb-10 flex h-12 w-12 items-center justify-center rounded-md border border-black/10 bg-black text-white transition-colors group-hover:border-white/15 group-hover:bg-white group-hover:text-black">
+                {service.icon}
               </div>
+              <h3 className="text-xl font-semibold leading-tight">
+                {service.title}
+              </h3>
+              <p className="mt-4 text-sm leading-6 text-black/60 transition-colors group-hover:text-white/65">
+                {service.description}
+              </p>
+              <div className="absolute bottom-0 left-0 h-px w-0 bg-white transition-all duration-500 group-hover:w-full" />
             </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

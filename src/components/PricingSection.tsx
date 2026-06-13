@@ -2,131 +2,103 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Percent, TrendingUp, Layers } from "lucide-react";
+  Bot,
+  Compass,
+  Lightbulb,
+  Rocket,
+  Settings2,
+  Sparkles,
+  Wand2,
+} from "lucide-react";
+import { useI18n } from "@/i18n";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const PricingSection = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
-  const cardsRef = useRef<HTMLDivElement[]>([]);
-
-  const pricingOptions = [
-    {
-      icon: <Percent className="w-12 h-12" />,
-      title: "Por comisión",
-      description: "Pagos basados en el éxito de tu proyecto",
-      features: [
-        "Sin costos iniciales",
-        "Pagos por resultados",
-        "Riesgo compartido",
-        "Alineación de objetivos",
-      ],
-    },
-    {
-      icon: <TrendingUp className="w-12 h-12" />,
-      title: "Por uso (SaaS)",
-      description: "Modelo escalable según tu crecimiento",
-      features: [
-        "Pago por utilización",
-        "Escalabilidad automática",
-        "Sin compromisos fijos",
-        "Crecimiento orgánico",
-      ],
-    },
-    {
-      icon: <Layers className="w-12 h-12" />,
-      title: "Modelo híbrido",
-      description: "Combinación de modelos adaptada a tu negocio",
-      features: [
-        "Flexibilidad máxima",
-        "Adaptado a tu industria",
-        "Escalable y sostenible",
-        "Optimización continua",
-      ],
-    },
-  ];
+  const stepsRef = useRef<HTMLDivElement[]>([]);
+  const { t } = useI18n();
+  const icons = [Compass, Lightbulb, Wand2, Settings2, Bot, Rocket, Sparkles];
+  const steps = t.process.steps.map(([title, copy], index) => [
+    title,
+    copy,
+    icons[index],
+  ]);
 
   useEffect(() => {
-    if (sectionRef.current && cardsRef.current.length > 0) {
-      gsap.fromTo(
-        cardsRef.current,
-        { opacity: 0, y: 50 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.8,
-          stagger: 0.2,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: "top 80%",
-            end: "bottom 20%",
-          },
+    if (!sectionRef.current) return;
+
+    gsap.fromTo(
+      stepsRef.current,
+      { opacity: 0.2, y: 50 },
+      {
+        opacity: 1,
+        y: 0,
+        stagger: 0.1,
+        duration: 0.75,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: "top 70%",
         },
-      );
-    }
+      },
+    );
   }, []);
 
   return (
-    <div ref={sectionRef} className="py-20 bg-white">
+    <section
+      ref={sectionRef}
+      className="relative overflow-hidden bg-[#f5f5f5] py-24 text-black md:py-32"
+    >
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-bold text-black mb-4">
-            Planes de pricing
-          </h2>
-          <p className="text-xl text-black max-w-2xl mx-auto mb-4">
-            Modelos de pago flexibles adaptados a tu negocio
-          </p>
-          <p className="text-sm text-black max-w-3xl mx-auto">
-            Nuestros precios se ajustan a la magnitud y uso del proyecto. Cotiza
-            sin compromiso.
-          </p>
-        </div>
+        <div className="grid gap-14 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)]">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <p className="mb-5 text-sm uppercase tracking-[0.35em] text-black/45">
+              {t.process.eyebrow}
+            </p>
+            <h2 className="max-w-xl text-4xl font-semibold leading-tight md:text-5xl xl:text-6xl">
+              {t.process.title}
+            </h2>
+            <p className="mt-6 max-w-xl text-lg leading-8 text-black/60">
+              {t.process.copy}
+            </p>
+          </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {pricingOptions.map((option, index) => (
-            <Card
-              key={index}
-              ref={(el) => {
-                if (el) cardsRef.current[index] = el;
-              }}
-              className="bg-black text-white border-none hover:scale-105 transition-transform duration-300 p-6 group shadow-xl shadow-white/30 hover:shadow-2xl hover:shadow-white/50"
-            >
-              <CardHeader className="text-center">
-                <div className="flex justify-center mb-4 text-white group-hover:scale-110 transition-transform duration-300">
-                  {option.icon}
+          <div className="relative mx-auto w-full max-w-4xl pl-0 md:pl-24">
+            <div className="absolute left-12 top-6 hidden h-[calc(100%-3rem)] w-px bg-black/12 md:block" />
+            <div className="space-y-4">
+              {steps.map(([title, copy, Icon], index) => (
+                <div
+                  key={title as string}
+                  ref={(el) => {
+                    if (el) stepsRef.current[index] = el;
+                  }}
+                  className="group relative rounded-lg border border-black/10 bg-white p-6 shadow-[0_18px_60px_rgba(0,0,0,0.07)] transition-all duration-500 hover:-translate-x-1 hover:bg-black hover:text-white"
+                >
+                  <div className="absolute left-[-5.25rem] top-1/2 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-black/10 bg-white text-black shadow-[0_12px_35px_rgba(0,0,0,0.12)] md:flex">
+                    <Icon className="h-[18px] w-[18px]" />
+                  </div>
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <p className="text-xs uppercase tracking-[0.25em] opacity-45">
+                        0{index + 1}
+                      </p>
+                      <h3 className="mt-2 text-2xl font-semibold">
+                        {title as string}
+                      </h3>
+                    </div>
+                    <Icon className="h-6 w-6 md:hidden" />
+                  </div>
+                  <p className="mt-4 max-w-xl text-sm leading-6 opacity-65">
+                    {copy as string}
+                  </p>
                 </div>
-                <CardTitle className="text-2xl font-bold text-white">
-                  {option.title}
-                </CardTitle>
-                <CardDescription className="text-white text-lg">
-                  {option.description}
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3">
-                  {option.features.map((feature, featureIndex) => (
-                    <li
-                      key={featureIndex}
-                      className="flex items-center text-white"
-                    >
-                      <span className="w-2 h-2 bg-white rounded-full mr-3"></span>
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
-          ))}
+              ))}
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
